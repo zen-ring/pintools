@@ -1,0 +1,262 @@
+1|14|NtSetEvent|
+1|80|NtProtectVirtualMemory|ProcessHandle=CURRENT_PROCESS, BaseAddress=0x7ffa778c1418, RegionSize=0x50, NewProtection=PAGE_READWRITE 
+1|80|NtProtectVirtualMemory|ProcessHandle=CURRENT_PROCESS, BaseAddress=0x7ffa778c1000, RegionSize=0x1000, NewProtection=PAGE_READONLY 
+1|80|NtProtectVirtualMemory|ProcessHandle=CURRENT_PROCESS, BaseAddress=0x7ffa778c14b0, RegionSize=0x20, NewProtection=PAGE_READWRITE 
+1|80|NtProtectVirtualMemory|ProcessHandle=CURRENT_PROCESS, BaseAddress=0x7ffa778c1000, RegionSize=0x1000, NewProtection=PAGE_READONLY 
+1|80|NtProtectVirtualMemory|ProcessHandle=CURRENT_PROCESS, BaseAddress=0x7ffa778c1470, RegionSize=0x20, NewProtection=PAGE_READWRITE 
+1|80|NtProtectVirtualMemory|ProcessHandle=CURRENT_PROCESS, BaseAddress=0x7ffa778c1000, RegionSize=0x1000, NewProtection=PAGE_READONLY 
+1|80|NtProtectVirtualMemory|ProcessHandle=CURRENT_PROCESS, BaseAddress=0x7ffa778c14d8, RegionSize=0x40, NewProtection=PAGE_READWRITE 
+1|80|NtProtectVirtualMemory|ProcessHandle=CURRENT_PROCESS, BaseAddress=0x7ffa778c1000, RegionSize=0x1000, NewProtection=PAGE_READONLY 
+1|80|NtProtectVirtualMemory|ProcessHandle=CURRENT_PROCESS, BaseAddress=0x7ffa778c1520, RegionSize=0x10, NewProtection=PAGE_READWRITE 
+1|80|NtProtectVirtualMemory|ProcessHandle=CURRENT_PROCESS, BaseAddress=0x7ffa778c1000, RegionSize=0x1000, NewProtection=PAGE_READONLY 
+1|80|NtProtectVirtualMemory|ProcessHandle=CURRENT_PROCESS, BaseAddress=0x7ffa778c15a0, RegionSize=0x58, NewProtection=PAGE_READWRITE 
+1|80|NtProtectVirtualMemory|ProcessHandle=CURRENT_PROCESS, BaseAddress=0x7ffa778c1000, RegionSize=0x1000, NewProtection=PAGE_READONLY 
+1|80|NtProtectVirtualMemory|ProcessHandle=CURRENT_PROCESS, BaseAddress=0x7ffa778c1498, RegionSize=0x10, NewProtection=PAGE_READWRITE 
+1|80|NtProtectVirtualMemory|ProcessHandle=CURRENT_PROCESS, BaseAddress=0x7ffa778c1000, RegionSize=0x1000, NewProtection=PAGE_READONLY 
+1|80|NtProtectVirtualMemory|ProcessHandle=CURRENT_PROCESS, BaseAddress=0x7ffa778c1538, RegionSize=0x60, NewProtection=PAGE_READWRITE 
+1|80|NtProtectVirtualMemory|ProcessHandle=CURRENT_PROCESS, BaseAddress=0x7ffa778c1000, RegionSize=0x1000, NewProtection=PAGE_READONLY 
+1|80|NtProtectVirtualMemory|ProcessHandle=CURRENT_PROCESS, BaseAddress=0x7ffa778c16d8, RegionSize=0x18, NewProtection=PAGE_READWRITE 
+1|80|NtProtectVirtualMemory|ProcessHandle=CURRENT_PROCESS, BaseAddress=0x7ffa778c1000, RegionSize=0x1000, NewProtection=PAGE_READONLY 
+1|80|NtProtectVirtualMemory|ProcessHandle=CURRENT_PROCESS, BaseAddress=0x7ffa778c1600, RegionSize=0xb8, NewProtection=PAGE_READWRITE 
+1|80|NtProtectVirtualMemory|ProcessHandle=CURRENT_PROCESS, BaseAddress=0x7ffa778c1000, RegionSize=0x1000, NewProtection=PAGE_READONLY 
+1|80|NtProtectVirtualMemory|ProcessHandle=CURRENT_PROCESS, BaseAddress=0x7ffa778c16c0, RegionSize=0x10, NewProtection=PAGE_READWRITE 
+1|80|NtProtectVirtualMemory|ProcessHandle=CURRENT_PROCESS, BaseAddress=0x7ffa778c1000, RegionSize=0x1000, NewProtection=PAGE_READONLY 
+1|18|NtOpenKey|DesiredAccess=ACCESS_KEY_QUERY_VALUE ACCESS_KEY_SET_VALUE , ObjectPath=`\Registry\MACHINE\System\CurrentControlSet\Control\SafeBoot\Option`
+1|18|NtOpenKey|DesiredAccess=ACCESS_KEY_QUERY_VALUE ACCESS_KEY_ENUMERATE_SUB_KEYS ACCESS_KEY_NOTIFY , ObjectPath=`\Registry\Machine\System\CurrentControlSet\Control\Srp\GP\DLL`
+1|22|NtQueryKey|
+1|15|NtClose|
+1|18|NtOpenKey|DesiredAccess=ACCESS_KEY_QUERY_VALUE , ObjectPath=`\Registry\Machine\Software\Policies\Microsoft\Windows\Safer\CodeIdentifiers`
+1|23|NtQueryValueKey|ValueName=`TransparentEnabled`, KeyValueInformationClass=KEY_VALUE_PARTIAL_INFORMATION 
+1|15|NtClose|
+1|33|NtQueryInformationToken|
+1|18|NtOpenKey|DesiredAccess=ACCESS_KEY_QUERY_VALUE , ObjectPath=`\REGISTRY\USER\S-1-5-21-1506901667-1888253216-1151493261-1001\Software\Policies\Microsoft\Windows\Safer\CodeIdentifiers`
+1|18|NtOpenKey|DesiredAccess=ACCESS_KEY_QUERY_VALUE ACCESS_KEY_ENUMERATE_SUB_KEYS ACCESS_KEY_NOTIFY , ObjectPath=`\Registry\Machine\System\CurrentControlSet\Control\FileSystem\`
+1|23|NtQueryValueKey|ValueName=`LongPathsEnabled`, KeyValueInformationClass=KEY_VALUE_PARTIAL_INFORMATION 
+1|23|NtQueryValueKey|ValueName=`LPGO`, KeyValueInformationClass=KEY_VALUE_PARTIAL_INFORMATION 
+1|15|NtClose|
+1|37|NtQueryInformationThread|
+1|364|NtQuerySystemInformationEx|
+1|364|NtQuerySystemInformationEx|
+1|176|NtCreateIoCompletion|
+1|211|NtCreateWorkerFactory|
+1|430|NtSetInformationWorkerFactory|
+1|202|NtCreateTimer2|
+1|208|NtCreateWaitCompletionPacket|
+1|144|NtAssociateWaitCompletionPacket|
+1|202|NtCreateTimer2|
+1|208|NtCreateWaitCompletionPacket|
+1|144|NtAssociateWaitCompletionPacket|
+1|430|NtSetInformationWorkerFactory|
+1|430|NtSetInformationWorkerFactory|
+1|36|NtOpenThreadToken|
+1|80|NtProtectVirtualMemory|ProcessHandle=CURRENT_PROCESS, BaseAddress=0x7ff767c41000, RegionSize=0x4a8, NewProtection=PAGE_READWRITE 
+1|24|NtAllocateVirtualMemory|ProcessHandle=CURRENT_PROCESS, BaseAddress=0x24712c09000, RegionSize=0x1000, AllocationType=MEM_COMMIT , Protect=PAGE_READWRITE 
+1|55|NtOpenSection|
+1|380|NtReleaseWorkerFactoryWorker|
+1|55|NtOpenSection|
+1|55|NtOpenSection|
+1|55|NtOpenSection|
+1|18|NtOpenKey|DesiredAccess=ACCESS_KEY_QUERY_VALUE , ObjectPath=`\Registry\MACHINE\System\CurrentControlSet\Control\Session Manager`
+1|23|NtQueryValueKey|ValueName=`SafeDllSearchMode`, KeyValueInformationClass=KEY_VALUE_PARTIAL_INFORMATION 
+1|24|NtAllocateVirtualMemory|ProcessHandle=CURRENT_PROCESS, BaseAddress=0x24712c0a000, RegionSize=0x1000, AllocationType=MEM_COMMIT , Protect=PAGE_READWRITE 
+2|67|NtContinue|
+2|1|NtWorkerFactoryWorkerReady|
+2|483|NtWaitForWorkViaWorkerFactory|
+2|380|NtReleaseWorkerFactoryWorker|
+3|67|NtContinue|
+3|1|NtWorkerFactoryWorkerReady|
+3|483|NtWaitForWorkViaWorkerFactory|
+3|380|NtReleaseWorkerFactoryWorker|
+3|61|NtQueryAttributesFile|
+2|61|NtQueryAttributesFile|
+2|61|NtQueryAttributesFile|
+3|61|NtQueryAttributesFile|
+3|51|NtOpenFile|DesiredAccess=ACCESS_FILE_READ_DATA , ObjectPath=`\??\C:\Windows\SYSTEM32\VCRUNTIME140D.dll`
+2|51|NtOpenFile|DesiredAccess=ACCESS_FILE_READ_DATA , ObjectPath=`\??\C:\Windows\SYSTEM32\VCRUNTIME140_1D.dll`
+2|74|NtCreateSection|
+3|74|NtCreateSection|
+2|18|NtOpenKey|DesiredAccess=ACCESS_KEY_QUERY_VALUE ACCESS_KEY_ENUMERATE_SUB_KEYS ACCESS_KEY_NOTIFY ACCESS_KEY_WOW64_64KEY , ObjectPath=`\Registry\Machine\System\CurrentControlSet\Control\Srp\GP\`
+3|18|NtOpenKey|DesiredAccess=ACCESS_KEY_QUERY_VALUE ACCESS_KEY_ENUMERATE_SUB_KEYS ACCESS_KEY_NOTIFY ACCESS_KEY_WOW64_64KEY , ObjectPath=`\Registry\Machine\System\CurrentControlSet\Control\Srp\GP\`
+2|23|NtQueryValueKey|ValueName=`RuleCount`, KeyValueInformationClass=KEY_VALUE_PARTIAL_INFORMATION 
+3|23|NtQueryValueKey|ValueName=`RuleCount`, KeyValueInformationClass=KEY_VALUE_PARTIAL_INFORMATION 
+3|15|NtClose|
+2|15|NtClose|
+2|51|NtOpenFile|DesiredAccess=ACCESS_FILE_READ_DATA , ObjectPath=`\Device\SrpDevice`
+3|51|NtOpenFile|DesiredAccess=ACCESS_FILE_READ_DATA , ObjectPath=`\Device\SrpDevice`
+3|40|NtMapViewOfSection|
+2|40|NtMapViewOfSection|
+3|480|NtWaitForAlertByThreadId|
+1|61|NtQueryAttributesFile|
+2|112|NtAlertThreadByThreadId|
+2|49|NtQueryPerformanceCounter|
+3|49|NtQueryPerformanceCounter|
+2|480|NtWaitForAlertByThreadId|
+3|80|NtProtectVirtualMemory|ProcessHandle=CURRENT_PROCESS, BaseAddress=0x7ffa7a48c000, RegionSize=0x3540, NewProtection=PAGE_READWRITE 
+3|80|NtProtectVirtualMemory|ProcessHandle=CURRENT_PROCESS, BaseAddress=0x7ffa7a48c000, RegionSize=0x3540, NewProtection=PAGE_READONLY 
+3|112|NtAlertThreadByThreadId|
+2|80|NtProtectVirtualMemory|ProcessHandle=CURRENT_PROCESS, BaseAddress=0x7ffa7a48c000, RegionSize=0x3540, NewProtection=PAGE_READWRITE 
+2|80|NtProtectVirtualMemory|ProcessHandle=CURRENT_PROCESS, BaseAddress=0x7ffa7a48c000, RegionSize=0x3540, NewProtection=PAGE_READONLY 
+2|480|NtWaitForAlertByThreadId|
+3|357|NtQuerySecurityAttributesToken|
+3|357|NtQuerySecurityAttributesToken|
+3|112|NtAlertThreadByThreadId|
+2|480|NtWaitForAlertByThreadId|
+1|61|NtQueryAttributesFile|
+3|112|NtAlertThreadByThreadId|
+3|35|NtQueryVirtualMemory|
+3|80|NtProtectVirtualMemory|ProcessHandle=CURRENT_PROCESS, BaseAddress=0x7ffa48f25000, RegionSize=0x158, NewProtection=PAGE_READWRITE 
+3|55|NtOpenSection|
+3|15|NtClose|
+3|15|NtClose|
+3|61|NtQueryAttributesFile|
+3|61|NtQueryAttributesFile|
+3|51|NtOpenFile|DesiredAccess=ACCESS_FILE_READ_DATA , ObjectPath=`\??\C:\Windows\SYSTEM32\ucrtbased.dll`
+3|74|NtCreateSection|
+3|18|NtOpenKey|DesiredAccess=ACCESS_KEY_QUERY_VALUE ACCESS_KEY_ENUMERATE_SUB_KEYS ACCESS_KEY_NOTIFY ACCESS_KEY_WOW64_64KEY , ObjectPath=`\Registry\Machine\System\CurrentControlSet\Control\Srp\GP\`
+3|23|NtQueryValueKey|ValueName=`RuleCount`, KeyValueInformationClass=KEY_VALUE_PARTIAL_INFORMATION 
+3|15|NtClose|
+3|51|NtOpenFile|DesiredAccess=ACCESS_FILE_READ_DATA , ObjectPath=`\Device\SrpDevice`
+3|40|NtMapViewOfSection|
+2|35|NtQueryVirtualMemory|
+2|80|NtProtectVirtualMemory|ProcessHandle=CURRENT_PROCESS, BaseAddress=0x7ffa6f808000, RegionSize=0x118, NewProtection=PAGE_READWRITE 
+3|49|NtQueryPerformanceCounter|
+3|80|NtProtectVirtualMemory|ProcessHandle=CURRENT_PROCESS, BaseAddress=0x7ffa7a48c000, RegionSize=0x3540, NewProtection=PAGE_READWRITE 
+3|80|NtProtectVirtualMemory|ProcessHandle=CURRENT_PROCESS, BaseAddress=0x7ffa7a48c000, RegionSize=0x3540, NewProtection=PAGE_READONLY 
+2|15|NtClose|
+2|15|NtClose|
+2|61|NtQueryAttributesFile|
+2|61|NtQueryAttributesFile|
+3|35|NtQueryVirtualMemory|
+3|80|NtProtectVirtualMemory|ProcessHandle=CURRENT_PROCESS, BaseAddress=0x7ffa378d9688, RegionSize=0x560, NewProtection=PAGE_READWRITE 
+3|15|NtClose|
+3|15|NtClose|
+3|80|NtProtectVirtualMemory|ProcessHandle=CURRENT_PROCESS, BaseAddress=0x7ffa48f25000, RegionSize=0x158, NewProtection=PAGE_READONLY 
+2|80|NtProtectVirtualMemory|ProcessHandle=CURRENT_PROCESS, BaseAddress=0x7ffa6f808000, RegionSize=0x118, NewProtection=PAGE_READONLY 
+3|80|NtProtectVirtualMemory|ProcessHandle=CURRENT_PROCESS, BaseAddress=0x7ffa378d9688, RegionSize=0x560, NewProtection=PAGE_READONLY 
+3|483|NtWaitForWorkViaWorkerFactory|
+2|483|NtWaitForWorkViaWorkerFactory|
+3|483|NtWaitForWorkViaWorkerFactory|
+1|51|NtOpenFile|DesiredAccess=ACCESS_FILE_READ_DATA , ObjectPath=`\??\C:\Windows\SYSTEM32\MSVCP140D.dll`
+1|74|NtCreateSection|
+1|18|NtOpenKey|DesiredAccess=ACCESS_KEY_QUERY_VALUE ACCESS_KEY_ENUMERATE_SUB_KEYS ACCESS_KEY_NOTIFY ACCESS_KEY_WOW64_64KEY , ObjectPath=`\Registry\Machine\System\CurrentControlSet\Control\Srp\GP\`
+1|23|NtQueryValueKey|ValueName=`RuleCount`, KeyValueInformationClass=KEY_VALUE_PARTIAL_INFORMATION 
+1|15|NtClose|
+1|51|NtOpenFile|DesiredAccess=ACCESS_FILE_READ_DATA , ObjectPath=`\Device\SrpDevice`
+1|40|NtMapViewOfSection|
+1|49|NtQueryPerformanceCounter|
+1|80|NtProtectVirtualMemory|ProcessHandle=CURRENT_PROCESS, BaseAddress=0x7ffa7a48c000, RegionSize=0x3540, NewProtection=PAGE_READWRITE 
+1|80|NtProtectVirtualMemory|ProcessHandle=CURRENT_PROCESS, BaseAddress=0x7ffa7a48c000, RegionSize=0x3540, NewProtection=PAGE_READONLY 
+1|380|NtReleaseWorkerFactoryWorker|
+1|35|NtQueryVirtualMemory|
+1|80|NtProtectVirtualMemory|ProcessHandle=CURRENT_PROCESS, BaseAddress=0x7ffa2f6b6000, RegionSize=0x638, NewProtection=PAGE_READWRITE 
+1|380|NtReleaseWorkerFactoryWorker|
+1|15|NtClose|
+3|80|NtProtectVirtualMemory|ProcessHandle=CURRENT_PROCESS, BaseAddress=0x7ff767c41000, RegionSize=0x4a8, NewProtection=PAGE_READONLY 
+2|483|NtWaitForWorkViaWorkerFactory|
+1|15|NtClose|
+3|80|NtProtectVirtualMemory|ProcessHandle=CURRENT_PROCESS, BaseAddress=0x7ffa2f6b6000, RegionSize=0x638, NewProtection=PAGE_READONLY 
+3|483|NtWaitForWorkViaWorkerFactory|
+1|14|NtSetEvent|
+1|76|NtApphelpCacheControl|
+1|76|NtApphelpCacheControl|
+1|76|NtApphelpCacheControl|
+1|76|NtApphelpCacheControl|
+1|76|NtApphelpCacheControl|
+1|14|NtSetEvent|
+1|80|NtProtectVirtualMemory|ProcessHandle=CURRENT_PROCESS, BaseAddress=0x7ffa37951000, RegionSize=0x100, NewProtection=PAGE_READONLY 
+1|350|NtQueryLicenseValue|
+1|80|NtProtectVirtualMemory|ProcessHandle=CURRENT_PROCESS, BaseAddress=0x7ffa37951000, RegionSize=0x100, NewProtection=PAGE_READWRITE 
+1|80|NtProtectVirtualMemory|ProcessHandle=CURRENT_PROCESS, BaseAddress=0x7ffa37951000, RegionSize=0x100, NewProtection=PAGE_READONLY 
+1|24|NtAllocateVirtualMemory|ProcessHandle=CURRENT_PROCESS, BaseAddress=0x24712c0b000, RegionSize=0x1000, AllocationType=MEM_COMMIT , Protect=PAGE_READWRITE 
+1|24|NtAllocateVirtualMemory|ProcessHandle=CURRENT_PROCESS, BaseAddress=0x24712c0c000, RegionSize=0x2000, AllocationType=MEM_COMMIT , Protect=PAGE_READWRITE 
+1|73|NtQueryVolumeInformationFile|
+1|73|NtQueryVolumeInformationFile|
+1|73|NtQueryVolumeInformationFile|
+1|80|NtProtectVirtualMemory|ProcessHandle=CURRENT_PROCESS, BaseAddress=0x7ffa37951000, RegionSize=0x100, NewProtection=PAGE_READWRITE 
+1|80|NtProtectVirtualMemory|ProcessHandle=CURRENT_PROCESS, BaseAddress=0x7ffa37951000, RegionSize=0x100, NewProtection=PAGE_READONLY 
+1|18|NtOpenKey|DesiredAccess=ACCESS_KEY_QUERY_VALUE ACCESS_KEY_ENUMERATE_SUB_KEYS ACCESS_KEY_NOTIFY , ObjectPath=`\Registry\Machine\System\CurrentControlSet\Control\Nls\Sorting\Versions`
+1|23|NtQueryValueKey|ValueName=``, KeyValueInformationClass=KEY_VALUE_FULL_INFORMATION 
+1|23|NtQueryValueKey|ValueName=`000604xx`, KeyValueInformationClass=KEY_VALUE_FULL_INFORMATION 
+1|24|NtAllocateVirtualMemory|ProcessHandle=CURRENT_PROCESS, BaseAddress=0x24712c0e000, RegionSize=0x1000, AllocationType=MEM_COMMIT , Protect=PAGE_READWRITE 
+1|24|NtAllocateVirtualMemory|ProcessHandle=CURRENT_PROCESS, BaseAddress=0x24712c0f000, RegionSize=0x1000, AllocationType=MEM_COMMIT , Protect=PAGE_READWRITE 
+1|24|NtAllocateVirtualMemory|ProcessHandle=CURRENT_PROCESS, BaseAddress=0x24712c10000, RegionSize=0x2000, AllocationType=MEM_COMMIT , Protect=PAGE_READWRITE 
+1|80|NtProtectVirtualMemory|ProcessHandle=CURRENT_PROCESS, BaseAddress=0x7ffa37951000, RegionSize=0x100, NewProtection=PAGE_READWRITE 
+1|80|NtProtectVirtualMemory|ProcessHandle=CURRENT_PROCESS, BaseAddress=0x7ffa37951000, RegionSize=0x100, NewProtection=PAGE_READONLY 
+1|80|NtProtectVirtualMemory|ProcessHandle=CURRENT_PROCESS, BaseAddress=0x7ffa37951000, RegionSize=0x100, NewProtection=PAGE_READWRITE 
+1|80|NtProtectVirtualMemory|ProcessHandle=CURRENT_PROCESS, BaseAddress=0x7ffa37951000, RegionSize=0x100, NewProtection=PAGE_READONLY 
+1|80|NtProtectVirtualMemory|ProcessHandle=CURRENT_PROCESS, BaseAddress=0x7ffa37951000, RegionSize=0x100, NewProtection=PAGE_READWRITE 
+1|80|NtProtectVirtualMemory|ProcessHandle=CURRENT_PROCESS, BaseAddress=0x7ffa37951000, RegionSize=0x100, NewProtection=PAGE_READONLY 
+1|80|NtProtectVirtualMemory|ProcessHandle=CURRENT_PROCESS, BaseAddress=0x7ffa37951000, RegionSize=0x100, NewProtection=PAGE_READWRITE 
+1|80|NtProtectVirtualMemory|ProcessHandle=CURRENT_PROCESS, BaseAddress=0x7ffa37951000, RegionSize=0x100, NewProtection=PAGE_READONLY 
+1|80|NtProtectVirtualMemory|ProcessHandle=CURRENT_PROCESS, BaseAddress=0x7ffa37951000, RegionSize=0x100, NewProtection=PAGE_READWRITE 
+1|80|NtProtectVirtualMemory|ProcessHandle=CURRENT_PROCESS, BaseAddress=0x7ffa37951000, RegionSize=0x100, NewProtection=PAGE_READONLY 
+1|80|NtProtectVirtualMemory|ProcessHandle=CURRENT_PROCESS, BaseAddress=0x7ffa37951000, RegionSize=0x100, NewProtection=PAGE_READWRITE 
+1|80|NtProtectVirtualMemory|ProcessHandle=CURRENT_PROCESS, BaseAddress=0x7ffa37951000, RegionSize=0x100, NewProtection=PAGE_READONLY 
+1|80|NtProtectVirtualMemory|ProcessHandle=CURRENT_PROCESS, BaseAddress=0x7ffa37951000, RegionSize=0x100, NewProtection=PAGE_READWRITE 
+1|80|NtProtectVirtualMemory|ProcessHandle=CURRENT_PROCESS, BaseAddress=0x7ffa37951000, RegionSize=0x100, NewProtection=PAGE_READONLY 
+1|80|NtProtectVirtualMemory|ProcessHandle=CURRENT_PROCESS, BaseAddress=0x7ffa37951000, RegionSize=0x100, NewProtection=PAGE_READWRITE 
+1|80|NtProtectVirtualMemory|ProcessHandle=CURRENT_PROCESS, BaseAddress=0x7ffa37951000, RegionSize=0x100, NewProtection=PAGE_READONLY 
+1|80|NtProtectVirtualMemory|ProcessHandle=CURRENT_PROCESS, BaseAddress=0x7ffa37951000, RegionSize=0x100, NewProtection=PAGE_READWRITE 
+1|80|NtProtectVirtualMemory|ProcessHandle=CURRENT_PROCESS, BaseAddress=0x7ffa37951000, RegionSize=0x100, NewProtection=PAGE_READONLY 
+1|80|NtProtectVirtualMemory|ProcessHandle=CURRENT_PROCESS, BaseAddress=0x7ffa37951000, RegionSize=0x100, NewProtection=PAGE_READWRITE 
+1|80|NtProtectVirtualMemory|ProcessHandle=CURRENT_PROCESS, BaseAddress=0x7ffa37951000, RegionSize=0x100, NewProtection=PAGE_READONLY 
+1|35|NtQueryVirtualMemory|
+1|35|NtQueryVirtualMemory|
+1|14|NtSetEvent|
+1|18|NtOpenKey|DesiredAccess=ACCESS_KEY_QUERY_VALUE , ObjectPath=`\Registry\MACHINE\System\CurrentControlSet\Control\Session Manager`
+1|23|NtQueryValueKey|ValueName=`SmtDelaySleepLoopWindowSize`, KeyValueInformationClass=KEY_VALUE_PARTIAL_INFORMATION 
+1|23|NtQueryValueKey|ValueName=`SmtDelaySpinCountThreshold`, KeyValueInformationClass=KEY_VALUE_PARTIAL_INFORMATION 
+1|23|NtQueryValueKey|ValueName=`SmtDelayBaseYield`, KeyValueInformationClass=KEY_VALUE_PARTIAL_INFORMATION 
+1|23|NtQueryValueKey|ValueName=`SmtFactorYield`, KeyValueInformationClass=KEY_VALUE_PARTIAL_INFORMATION 
+1|23|NtQueryValueKey|ValueName=`SmtDelayMaxYield`, KeyValueInformationClass=KEY_VALUE_PARTIAL_INFORMATION 
+1|15|NtClose|
+1|430|NtSetInformationWorkerFactory|
+1|14|NtSetEvent|
+1|464|NtTestAlert|
+1|67|NtContinue|
+1|35|NtQueryVirtualMemory|
+1|35|NtQueryVirtualMemory|
+1|35|NtQueryVirtualMemory|
+1|199|NtCreateThreadEx|ProcessHandle=CURRENT_PROCESS, StartRoutine=0x7ff767c31438
+1|35|NtQueryVirtualMemory|
+4|7|NtDeviceIoControlFile|FileHandle=0x54, IoControlCode=0x500016, InputBuffer=0xfb27bfed50, InputBufferLength=0x30, BufferData=[0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x01, 0x00, 0x00, 0x00, 0x01, 0x00, 0x00, 0x00, 0x0a, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0xd0, 0xee, 0xbf, 0x27, 0xfb, 0x00, 0x00, 0x00]...
+1|58|NtWriteVirtualMemory|ProcessHandle=CURRENT_PROCESS, BaseAddress=0xfb278ff720, Buffer=0x7ff767c3aca4, NumberOfBytesToWrite=0x3, BufferData=`123`
+4|24|NtAllocateVirtualMemory|ProcessHandle=CURRENT_PROCESS, BaseAddress=0x24712c12000, RegionSize=0x1000, AllocationType=MEM_COMMIT , Protect=PAGE_READWRITE 
+4|14|NtSetEvent|
+4|464|NtTestAlert|
+4|67|NtContinue|
+4|37|NtQueryInformationThread|
+4|14|NtSetEvent|
+4|83|NtTerminateThread|
+1|8|NtWriteFile|FileHandle=0x60, Buffer=0xfb278fdb30, Length=0xe, BufferData=[0x48, 0x65, 0x6c, 0x6c, 0x6f, 0x20, 0x57, 0x6f, 0x72, 0x6c, 0x64, 0x21, 0x0d, 0x0a]
+1|36|NtOpenThreadToken|
+1|37|NtQueryInformationThread|
+1|24|NtAllocateVirtualMemory|ProcessHandle=CURRENT_PROCESS, BaseAddress=0x24712c13000, RegionSize=0x1000, AllocationType=MEM_COMMIT , Protect=PAGE_READWRITE 
+1|55|NtOpenSection|
+1|61|NtQueryAttributesFile|
+1|51|NtOpenFile|DesiredAccess=ACCESS_FILE_READ_DATA , ObjectPath=`\??\C:\Windows\SYSTEM32\kernel.appcore.dll`
+1|74|NtCreateSection|
+1|18|NtOpenKey|DesiredAccess=ACCESS_KEY_QUERY_VALUE ACCESS_KEY_ENUMERATE_SUB_KEYS ACCESS_KEY_NOTIFY ACCESS_KEY_WOW64_64KEY , ObjectPath=`\Registry\Machine\System\CurrentControlSet\Control\Srp\GP\`
+1|23|NtQueryValueKey|ValueName=`RuleCount`, KeyValueInformationClass=KEY_VALUE_PARTIAL_INFORMATION 
+1|15|NtClose|
+1|51|NtOpenFile|DesiredAccess=ACCESS_FILE_READ_DATA , ObjectPath=`\Device\SrpDevice`
+1|40|NtMapViewOfSection|
+1|49|NtQueryPerformanceCounter|
+1|80|NtProtectVirtualMemory|ProcessHandle=CURRENT_PROCESS, BaseAddress=0x7ffa76395000, RegionSize=0xd8, NewProtection=PAGE_READONLY 
+1|80|NtProtectVirtualMemory|ProcessHandle=CURRENT_PROCESS, BaseAddress=0x7ffa7a48c000, RegionSize=0x3540, NewProtection=PAGE_READWRITE 
+1|80|NtProtectVirtualMemory|ProcessHandle=CURRENT_PROCESS, BaseAddress=0x7ffa7a48c000, RegionSize=0x3540, NewProtection=PAGE_READONLY 
+1|35|NtQueryVirtualMemory|
+1|80|NtProtectVirtualMemory|ProcessHandle=CURRENT_PROCESS, BaseAddress=0x7ffa7638a5d0, RegionSize=0xa60, NewProtection=PAGE_READWRITE 
+1|55|NtOpenSection|
+1|40|NtMapViewOfSection|
+1|49|NtQueryPerformanceCounter|
+1|80|NtProtectVirtualMemory|ProcessHandle=CURRENT_PROCESS, BaseAddress=0x7ffa7a48c000, RegionSize=0x3540, NewProtection=PAGE_READWRITE 
+1|80|NtProtectVirtualMemory|ProcessHandle=CURRENT_PROCESS, BaseAddress=0x7ffa7a48c000, RegionSize=0x3540, NewProtection=PAGE_READONLY 
+1|35|NtQueryVirtualMemory|
+1|80|NtProtectVirtualMemory|ProcessHandle=CURRENT_PROCESS, BaseAddress=0x7ffa7958e0d8, RegionSize=0x598, NewProtection=PAGE_READWRITE 
+1|380|NtReleaseWorkerFactoryWorker|
+1|15|NtClose|
+1|80|NtProtectVirtualMemory|ProcessHandle=CURRENT_PROCESS, BaseAddress=0x7ffa7638a5d0, RegionSize=0xa60, NewProtection=PAGE_READONLY 
+1|15|NtClose|
+1|15|NtClose|
+1|80|NtProtectVirtualMemory|ProcessHandle=CURRENT_PROCESS, Base
